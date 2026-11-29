@@ -1,65 +1,41 @@
-# Hi, I'm Milo 👋
+# Hi, I'm Milo
 
-> *“Study hard what interests you the most in the most undisciplined, irreverent and original manner possible.”*
->
-> — **Richard P. Feynman**
+**AI · Mathematical Modeling · Complex Systems**
 
-I'm a master's student at the University of Tokyo, studying complex networks and financial markets. I like digging into crypto, DeFi, prediction markets, and whatever else catches my curiosity.
+I'm a master's student at the University of Tokyo. My research interests include artificial intelligence, stochastic dynamics, complex networks, and their applications to financial markets and decentralized economic systems.
 
-## Crypto, DeFi & On-chain Data
+My academic research focuses on the evolving structure of cryptocurrency markets and network-based portfolio construction.
 
-### 🎲 [Gambling Apocalypse — Part I: Who Is Actually Smart Money?](https://github.com/DINGMINZHAO/gambling-apocalypse-p1)
+## Selected Research
 
-A Polymarket research project investigating whether successful wallets possess persistent forecasting skill, whether wallet behavior contains predictive information beyond market probabilities, and when larger bets reveal genuine conviction.
+### AI for Web3 & Financial Markets
 
-**569.5M historical trades · 1.17M wallets · Empirical Bayes · Statistical Inference · Deep Learning**
+#### Gambling Apocalypse — Prediction Market Intelligence
 
-[Research Report](https://github.com/DINGMINZHAO/gambling-apocalypse-p1/blob/main/reports/Gambling_Apocalypse_Part_I.pdf)
+A research series investigating trader skill, information dynamics, and predictive signals in Polymarket, based on approximately 570 million historical trades and 1.17 million wallets.
 
-### 💧 [DEX Trading & Liquidity Intelligence](https://github.com/DINGMINZHAO/dex-trading-liquidity-intelligence)
+- [Part I — Who Is Actually Smart Money?](https://github.com/DINGMINZHAO/gambling-apocalypse-p1): persistent forecasting skill, empirical Bayes estimation, statistical inference, and the predictive information in wallet behavior. [Research report](https://github.com/DINGMINZHAO/gambling-apocalypse-p1/blob/main/reports/Gambling_Apocalypse_Part_I.pdf)
+- [Part II — The Dynamics of Smart Money](https://github.com/DINGMINZHAO/gambling-apocalypse-p2): time-varying trader skill, state-space models, neural dynamics, and market information flow. *Research preview — work in progress.*
 
-An empirical study of trading activity, execution costs, concentrated liquidity, and fee-tier competition in Uniswap V3. Includes an interactive dashboard and analysis of 92 days of Ethereum on-chain activity.
+### Quantitative Finance & Risk
 
-**581K swaps · $7.47B trading volume · Market Microstructure · DeFi Analytics · Streamlit**
+#### [Credit Portfolio Risk Modeling & Simulation](https://github.com/DINGMINZHAO/credit-portfolio-risk)
 
-[Research Report](https://github.com/DINGMINZHAO/dex-trading-liquidity-intelligence/blob/main/reports/q3_research_report.md)
+Mortgage credit-state transitions, out-of-time model validation, loss severity, and dependent portfolio loss simulation using 850,000 sampled Freddie Mac mortgages and approximately 51.7 million monthly performance records.
 
-### 📈 [Bitcoin Volatility Forecasting](https://github.com/DINGMINZHAO/btc-volatility-forecasting)
+[Research report](https://github.com/DINGMINZHAO/credit-portfolio-risk/blob/main/reports/credit_portfolio_risk_results.md)
 
-Forecasting hourly Bitcoin volatility using perpetual futures data, HAR-X models, and time-varying parameter estimation with a Kalman filter. Includes out-of-sample evaluation and statistical model comparisons.
+#### [Portfolio Risk Assessment & Model Validation](https://github.com/DINGMINZHAO/portfolio-risk-validation)
 
-**Time Series Forecasting · State-Space Models · Kalman Filter · Model Evaluation**
+Independent evaluation of five portfolio strategies through VaR and Expected Shortfall backtesting, GARCH-based risk models, and historical and hypothetical stress testing.
 
-### 🔍 [On-chain Risk Intelligence Agent](https://github.com/DINGMINZHAO/onchain-risk-agent)
+[Research report](https://github.com/DINGMINZHAO/portfolio-risk-validation/blob/main/reports/Beyond_Optimization_Research_Report.md)
 
-A Bitcoin transaction investigation prototype combining leakage-aware machine learning, graph-based transaction tracing, retrieval-augmented generation, and an LLM agent for evidence-based risk analysis.
+## Applied Research & AI Systems
 
-**Graph Analytics · Machine Learning · LLM Agents · Blockchain Forensics**
+- [On-chain Risk Intelligence Agent](https://github.com/DINGMINZHAO/onchain-risk-agent) — Bitcoin transaction investigation prototype combining leakage-aware machine learning, graph tracing, RAG, and an LLM agent.
+- [DEX Trading & Liquidity Intelligence](https://github.com/DINGMINZHAO/dex-trading-liquidity-intelligence) — empirical analysis of Uniswap V3 execution costs, liquidity, and fee-tier competition across 581,000 swaps and $7.47 billion in trading volume. [Research report](https://github.com/DINGMINZHAO/dex-trading-liquidity-intelligence/blob/main/reports/q3_research_report.md)
 
-## Quant Finance & Risk
+---
 
-### [Portfolio Risk Assessment & Model Validation](https://github.com/DINGMINZHAO/portfolio-risk-validation)
-
-Independent evaluation of five investment strategies using VaR and Expected Shortfall backtesting, GARCH-based risk models, and historical and hypothetical stress testing.
-
-### [Option Hedging Effectiveness & Residual Risk](https://github.com/DINGMINZHAO/option-hedging-risk)
-
-A historical assessment of SPY delta-hedging policies, incorporating P&L simulation, trading costs, tail-risk analysis, and market stress regimes.
-
-### [Credit Portfolio Risk Modeling & Simulation](https://github.com/DINGMINZHAO/credit-portfolio-risk)
-
-End-to-end mortgage credit risk research using Freddie Mac loan-level data, covering delinquency transition modeling, independent out-of-time validation, loss severity, and portfolio loss simulation.
-
-### [Credit Risk Decision Engine](https://github.com/DINGMINZHAO/credit-risk-decision-engine)
-
-Behavioral default prediction connected to risk segmentation, credit policy simulation, expected loss estimation, and portfolio monitoring.
-
-## Research
-
-My academic research focuses on **network science and cryptocurrency markets**, studying how relationships between digital assets evolve and how complex network structures can inform portfolio construction and diversification.
-
-I'm particularly interested in connecting methods from complex systems, stochastic processes, and statistical learning with financial and blockchain data.
-
-## Outside of Research
-
-I enjoy underground metal, especially doom, sludge, and other extreme genres. I also play electric guitar 🎸.
+Outside research, I enjoy underground metal, especially doom and sludge, and play electric guitar.
