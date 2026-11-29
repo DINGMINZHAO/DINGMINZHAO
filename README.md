@@ -12,29 +12,36 @@ My academic research focuses on the evolving structure of cryptocurrency markets
 
 #### Gambling Apocalypse — Prediction Market Intelligence
 
-A research series investigating trader skill, information dynamics, and predictive signals in Polymarket, based on approximately 570 million historical trades and 1.17 million wallets.
+Can we tell who is genuinely good at predicting the future and who has simply been lucky? I explore this question using approximately 570 million historical trades from 1.17 million wallets on Polymarket.
 
-- [Part I — Who Is Actually Smart Money?](https://github.com/DINGMINZHAO/gambling-apocalypse-p1): persistent forecasting skill, empirical Bayes estimation, statistical inference, and the predictive information in wallet behavior. [Research report](https://github.com/DINGMINZHAO/gambling-apocalypse-p1/blob/main/reports/Gambling_Apocalypse_Part_I.pdf)
-- [Part II — The Dynamics of Smart Money](https://github.com/DINGMINZHAO/gambling-apocalypse-p2): time-varying trader skill, state-space models, neural dynamics, and market information flow. *Research preview — work in progress.*
+- [Part I — Who Is Actually Smart Money?](https://github.com/DINGMINZHAO/gambling-apocalypse-p1): I study whether successful traders consistently make better predictions than others, and whether their trading behavior tells us something that market prices alone do not. [Research report](https://github.com/DINGMINZHAO/gambling-apocalypse-p1/blob/main/reports/Gambling_Apocalypse_Part_I.pdf)
+- [Part II — The Dynamics of Smart Money](https://github.com/DINGMINZHAO/gambling-apocalypse-p2): I extend this research to understand how trader skill changes over time, how information spreads through the market, and whether these dynamics can help us anticipate future price movements. *Research preview — work in progress.*
 
 ### Quantitative Finance & Risk
 
 #### [Credit Portfolio Risk Modeling & Simulation](https://github.com/DINGMINZHAO/credit-portfolio-risk)
 
-Mortgage credit-state transitions, out-of-time model validation, loss severity, and dependent portfolio loss simulation using 850,000 sampled Freddie Mac mortgages and approximately 51.7 million monthly performance records.
+Using the repayment histories of 850,000 mortgages, I study how borrowers fall behind on their payments and how financial distress across borrowers can translate into large losses for a loan portfolio. I also examine how well the models perform on later loan cohorts and how portfolio losses change under adverse economic conditions.
 
 [Research report](https://github.com/DINGMINZHAO/credit-portfolio-risk/blob/main/reports/credit_portfolio_risk_results.md)
 
 #### [Portfolio Risk Assessment & Model Validation](https://github.com/DINGMINZHAO/portfolio-risk-validation)
 
-Independent evaluation of five portfolio strategies through VaR and Expected Shortfall backtesting, GARCH-based risk models, and historical and hypothetical stress testing.
+I compare five investment strategies to understand how much investors might lose when markets turn against them. I test whether commonly used risk models accurately anticipate large losses and examine how each portfolio would behave during financial crises and hypothetical market shocks.
 
 [Research report](https://github.com/DINGMINZHAO/portfolio-risk-validation/blob/main/reports/Beyond_Optimization_Research_Report.md)
 
 ## Others
 
-- [On-chain Risk Intelligence Agent](https://github.com/DINGMINZHAO/onchain-risk-agent) — Bitcoin transaction investigation prototype combining leakage-aware machine learning, graph tracing, RAG, and an LLM agent.
-- [DEX Trading & Liquidity Intelligence](https://github.com/DINGMINZHAO/dex-trading-liquidity-intelligence) — empirical analysis of Uniswap V3 execution costs, liquidity, and fee-tier competition across 581,000 swaps and $7.47 billion in trading volume. [Research report](https://github.com/DINGMINZHAO/dex-trading-liquidity-intelligence/blob/main/reports/q3_research_report.md)
+#### [On-chain Risk Intelligence Agent](https://github.com/DINGMINZHAO/onchain-risk-agent)
+
+I build an AI agent that helps investigate potentially illicit Bitcoin transactions. Rather than simply labeling a transaction as suspicious, it traces connections between transactions and gathers evidence to explain why a particular transaction may deserve further investigation.
+
+#### [DEX Trading & Liquidity Intelligence](https://github.com/DINGMINZHAO/dex-trading-liquidity-intelligence)
+
+Why do traders choose one liquidity pool over another when both trade the same assets? Using more than 581,000 swaps on Uniswap V3, I explore how trading fees, liquidity, and execution costs shape trading activity across two competing pools.
+
+[Research report](https://github.com/DINGMINZHAO/dex-trading-liquidity-intelligence/blob/main/reports/q3_research_report.md)
 
 ---
 
