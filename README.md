@@ -1,11 +1,5 @@
 # Hi, I'm Milo
 
-**AI · Mathematical Modeling · Complex Systems**
-
-I'm a master's student at the University of Tokyo. My research interests include artificial intelligence, stochastic dynamics, complex networks, and their applications to financial markets and decentralized economic systems.
-
-My academic research focuses on the evolving structure of cryptocurrency markets and network-based portfolio construction.
-
 ## Selected Research
 
 ### AI for Web3
