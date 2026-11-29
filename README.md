@@ -1,7 +1,5 @@
 # Hi, I'm Milo
 
-## Selected Research
-
 ### AI for Web3
 
 #### Gambling Apocalypse — Prediction Market Intelligence
@@ -39,4 +37,4 @@ Why do traders choose one liquidity pool over another when both trade the same a
 
 ---
 
-Outside research, I enjoy underground metal, especially doom and sludge, and play electric guitar.
+Outside research, I enjoy underground metal, especially doom and sludge. I can play electric guitar.🎸
