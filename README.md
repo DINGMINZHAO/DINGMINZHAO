@@ -8,7 +8,7 @@ My academic research focuses on the evolving structure of cryptocurrency markets
 
 ## Selected Research
 
-### AI for Web3 & Financial Markets
+### AI for Web3
 
 #### Gambling Apocalypse — Prediction Market Intelligence
 
@@ -31,7 +31,7 @@ Independent evaluation of five portfolio strategies through VaR and Expected Sho
 
 [Research report](https://github.com/DINGMINZHAO/portfolio-risk-validation/blob/main/reports/Beyond_Optimization_Research_Report.md)
 
-## Applied Research & AI Systems
+## Others
 
 - [On-chain Risk Intelligence Agent](https://github.com/DINGMINZHAO/onchain-risk-agent) — Bitcoin transaction investigation prototype combining leakage-aware machine learning, graph tracing, RAG, and an LLM agent.
 - [DEX Trading & Liquidity Intelligence](https://github.com/DINGMINZHAO/dex-trading-liquidity-intelligence) — empirical analysis of Uniswap V3 execution costs, liquidity, and fee-tier competition across 581,000 swaps and $7.47 billion in trading volume. [Research report](https://github.com/DINGMINZHAO/dex-trading-liquidity-intelligence/blob/main/reports/q3_research_report.md)
