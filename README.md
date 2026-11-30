@@ -23,7 +23,7 @@ I compare five investment strategies to understand how much investors might lose
 
 [Research report](https://github.com/DINGMINZHAO/portfolio-risk-validation/blob/main/reports/Beyond_Optimization_Research_Report.md)
 
-## Others
+### Others
 
 #### [On-chain Risk Intelligence Agent](https://github.com/DINGMINZHAO/onchain-risk-agent)
 
