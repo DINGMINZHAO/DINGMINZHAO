@@ -29,12 +29,6 @@ I compare five investment strategies to understand how much investors might lose
 
 [Research report](https://github.com/DINGMINZHAO/portfolio-risk-validation/blob/main/reports/Beyond_Optimization_Research_Report.md)
 
-### Others
-
-#### [On-chain Risk Intelligence Agent](https://github.com/DINGMINZHAO/onchain-risk-agent)
-
-I build an AI agent that helps investigate potentially illicit Bitcoin transactions. Rather than simply labeling a transaction as suspicious, it traces connections between transactions and gathers evidence to explain why a particular transaction may deserve further investigation.
-
 ---
 
 Outside research, I enjoy underground metal, especially doom and sludge. I can play electric guitar.🎸
