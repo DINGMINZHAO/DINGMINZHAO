@@ -17,17 +17,7 @@ Using 3.74 million on-chain events from six Uniswap V3 pools, I reconstruct how 
 
 ### Quantitative Finance & Risk
 
-#### [Credit Portfolio Risk Modeling & Simulation](https://github.com/DINGMINZHAO/credit-portfolio-risk)
-
-Using the repayment histories of 850,000 mortgages, I study how borrowers fall behind on their payments and how financial distress across borrowers can translate into large losses for a loan portfolio. I also examine how well the models perform on later loan cohorts and how portfolio losses change under adverse economic conditions.
-
-[Research report](https://github.com/DINGMINZHAO/credit-portfolio-risk/blob/main/reports/credit_portfolio_risk_results.md)
-
-#### [Portfolio Risk Assessment & Model Validation](https://github.com/DINGMINZHAO/portfolio-risk-validation)
-
-I compare five investment strategies to understand how much investors might lose when markets turn against them. I test whether commonly used risk models accurately anticipate large losses and examine how each portfolio would behave during financial crises and hypothetical market shocks.
-
-[Research report](https://github.com/DINGMINZHAO/portfolio-risk-validation/blob/main/reports/Beyond_Optimization_Research_Report.md)
+🚧 Under construction.
 
 ---
 
